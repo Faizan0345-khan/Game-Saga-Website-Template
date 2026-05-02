@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Game Saga - Game Details | I.G.I-2</title>
+    
+
+<!-- To this: -->
+<link rel="stylesheet" href="game.css">
+<script src="game.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+</head>
+
+<body>
+    <!-- Header File -->
+    <Header>
+        <a href="index.html" class="logo">
+            <img src="images/replica.png" alt="Game Saga Logo">
+        </a>
+        <div class="nav1">
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">Action</a></li>
+                <li><a href="#">Arcade</a></li>
+                <li><a href="#">Adventure</a></li>
+                <li><a href="#">Shooting</a></li>
+                <li><a href="#">Strategy</a></li>
+                <li><a href="#">War</a></li>
+                <li><a href="#">Racing</a></li>
+                <li><a href="#">Fighting</a></li>
+                <li><a href="#">Horror</a></li>
+            </ul>
+        </div>
+        <div class="nav-icon">
+            <button class="menu" id="loginBtn">Log In</button>
+            <div class="bx bx-menu" id="menu"></div>
+        </div>
+    </Header>
+
+    <!-- Game Details Content -->
+    <section class="game-details">
+        <a href="index.html" class="back-button">
+            <i class="bx bx-arrow-back"></i> Back to Games
+        </a>
+
+        <div class="game-detail-container">
+            <!-- Left Side - Gallery -->
+            <div class="game-gallery">
+                <img src="images/1.jpg" alt="Main Game Image" class="main-image" id="mainImage">
+                <div class="thumbnail-gallery">
+                    <img src="images/1.jpg" alt="Thumbnail 1" class="thumbnail active" onclick="changeImage(this, 'images/1.jpg')">
+                    <img src="images/2.jpg" alt="Thumbnail 2" class="thumbnail" onclick="changeImage(this, 'images/2.jpg')">
+                    <img src="images/3.jpg" alt="Thumbnail 3" class="thumbnail" onclick="changeImage(this, 'images/3.jpg')">
+                    <img src="images/4.JPG" alt="Thumbnail 4" class="thumbnail" onclick="changeImage(this, 'images/4.JPG')">
+                </div>
+            </div>
+
+            <!-- Right Side - Game Info -->
+            <div class="game-info">
+                <h1>I.G.I-2: Covert Strike</h1>
+                <div class="game-meta">
+                    <span class="game-badge"><i class="bx bx-calendar"></i> 2024</span>
+                    <span class="game-badge"><i class="bx bx-category"></i> Action, Shooting</span>
+                    <span class="game-badge"><i class="bx bx-user"></i> Single Player</span>
+                </div>
+                <div class="game-rating-large">
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star-half"></i>
+                    <span style="color: #b0b0b0; margin-left: 10px;">4.5/5 (1,234 reviews)</span>
+                </div>
+                <p class="game-description">
+                    I.G.I-2: Covert Strike is an intense first-person shooter that puts you in the boots of elite 
+                    operative David Jones. Infiltrate enemy territory, complete high-stakes missions, and uncover 
+                    a global conspiracy. With stunning graphics, realistic weapon mechanics, and immersive 
+                    environments, this game delivers an unforgettable tactical experience.
+                </p>
+
+                <div class="game-specs">
+                    <div class="spec-row">
+                        <span class="spec-label">Game Size:</span>
+                        <span class="spec-value">3.4 GB</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Genre:</span>
+                        <span class="spec-value">First-Person Shooter / Stealth</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Developer:</span>
+                        <span class="spec-value">Innerloop Studios</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Publisher:</span>
+                        <span class="spec-value">Codemasters</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Release Date:</span>
+                        <span class="spec-value">March 15, 2024</span>
+                    </div>
+                </div>
+
+                <div class="download-section">
+                    <button class="download-btn" onclick="showToast('Download started! 🎮')">
+                        <i class="bx bx-download"></i> Download Now
+                    </button>
+                    <button class="wishlist-btn" onclick="showToast('Added to wishlist! ❤️')">
+                        <i class="bx bx-heart"></i> Add to Wishlist
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- System Requirements -->
+        <div class="requirements-section">
+            <h2><i class="bx bx-cog"></i> System Requirements</h2>
+            <div class="requirements-grid">
+                <div class="req-box">
+                    <h3>Minimum Requirements</h3>
+                    <ul>
+                        <li>OS: Windows 10 64-bit</li>
+                        <li>Processor: Intel Core i5-4460 / AMD FX-6300</li>
+                        <li>Memory: 8 GB RAM</li>
+                        <li>Graphics: NVIDIA GeForce GTX 960 / AMD Radeon R9 280</li>
+                        <li>DirectX: Version 11</li>
+                        <li>Storage: 15 GB available space</li>
+                    </ul>
+                </div>
+                <div class="req-box">
+                    <h3>Recommended Requirements</h3>
+                    <ul>
+                        <li>OS: Windows 11 64-bit</li>
+                        <li>Processor: Intel Core i7-8700K / AMD Ryzen 5 3600</li>
+                        <li>Memory: 16 GB RAM</li>
+                        <li>Graphics: NVIDIA GeForce RTX 2060 / AMD Radeon RX 5700</li>
+                        <li>DirectX: Version 12</li>
+                        <li>Storage: 15 GB SSD available space</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Screenshots Section -->
+        <div class="screenshots-section">
+            <h2><i class="bx bx-image"></i> Game Screenshots</h2>
+            <div class="screenshots-grid">
+                <div class="screenshot-item" onclick="showToast('Viewing screenshot 1')">
+                    <img src="images/1.jpg" alt="Screenshot 1">
+                </div>
+                <div class="screenshot-item" onclick="showToast('Viewing screenshot 2')">
+                    <img src="images/2.jpg" alt="Screenshot 2">
+                </div>
+                <div class="screenshot-item" onclick="showToast('Viewing screenshot 3')">
+                    <img src="images/3.jpg" alt="Screenshot 3">
+                </div>
+                <div class="screenshot-item" onclick="showToast('Viewing screenshot 4')">
+                    <img src="images/4.JPG" alt="Screenshot 4">
+                </div>
+            </div>
+        </div>
+
+        <!-- Comments Section -->
+        <div class="comments-section">
+            <h2><i class="bx bx-message-dots"></i> User Reviews</h2>
+            <div class="comment-form">
+                <input type="text" class="comment-input" id="commentInput" placeholder="Write your review...">
+                <button class="comment-btn" onclick="addComment()">Post Review</button>
+            </div>
+            <div class="comments-list" id="commentsList">
+                <div class="comment-item">
+                    <div class="comment-user">🎮 Alex Mercer</div>
+                    <div class="comment-text">Amazing game! The graphics are stunning and gameplay is smooth. Highly recommend!</div>
+                    <div class="comment-date">Posted on Dec 15, 2024</div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-user">🔥 ShadowBlade</div>
+                    <div class="comment-text">Best FPS game I've played this year. The stealth mechanics are top-notch.</div>
+                    <div class="comment-date">Posted on Dec 10, 2024</div>
+                </div>
+                <div class="comment-item">
+                    <div class="comment-user">⭐ GameMaster</div>
+                    <div class="comment-text">Great storyline and amazing missions. Worth every penny!</div>
+                    <div class="comment-date">Posted on Dec 5, 2024</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <img src="images/logo.png" alt="Game Saga Logo" class="footer-logo">
+                    <div class="footer-address">
+                        <p>Pakistan KPK, Mardan street 14,<br>Barkhandi 23200</p>
+                        <p>📞 +92124745531</p>
+                        <p>✉️ Khansfaizan383@gmail.com</p>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Privacy & Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">Men's Shopping</a></li>
+                        <li><a href="#">Women's Shopping</a></li>
+                        <li><a href="#">Kids Shopping</a></li>
+                        <li><a href="#">Furniture</a></li>
+                        <li><a href="#">Discount</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Affiliate</a></li>
+                        <li><a href="#">Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 All Rights Reserved. Design By <strong>Ahmad Faizan Khan</strong></p>
+        </div>
+    </footer>
+    
+    <script src="game.js"></script>
+</body>
+
+</html>
